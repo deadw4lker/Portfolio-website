@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-image: linear-gradient(to right,rgb(233, 93, 214) ,rgb(154, 58, 213));
+}
+ul{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    position: relative;
+    top: 3px;
+    margin:auto ;
+    margin-right:7px ;
+    border: 2px solid purple;
+    border-radius: 5mm;
+    padding: 3px 3px;
+
+}
+.portf{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 20px;
+    margin: auto;
+    margin-right: 24px;
+    font-weight: bold;
+}
+a.link:hover{
+    background-color: rgb(65, 61, 61);
+    transform: scale(1.06);
+}
+li{
+    /* background-color: rgb(0, 0, 0); */
+    color: white;
+    padding: 4px 15px;
+    /* border-radius: 4mm; */
+}
+.sign{
+    height: 60px;
+    margin-left: -45px;
+    margin-top: -1px;
+
+}
+a.link{
+    text-decoration: none;
+    color: black;
+    background-color: black;
+    border-radius: 4mm;
+    transition: transform 0.3s ease-in-out;
+}
+ul li{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+nav{
+    display: flex;
+    justify-content:space-between;
+    padding: 10px;
+}
+.box{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 23px;
+    font-weight: bolder;
+}
+.info{
+    margin-top: 30px;
+    justify-self: center;
+    text-align: center;
+    font-family:"lobster", sans-serif;
+
+}
+main div p{
+    margin-top:10px;
+    font-size: 18px;
+}
+
+.about{
+    height: 80px;
+    width:800px;
+    background-color: rgb(190, 79, 226);
+    border: 1px solid rgb(255, 255, 255);
+    justify-self: center;
+    margin-top: 50px;
+    border-radius: 3mm;
+    padding: 7px;
+    font-family:cursive;
+    font-size: 18px;
+    transition: transform 0.3s ease-in-out;
+    text-align: center;
+    box-shadow: 2px 8px 9px rgb(64, 62, 62);
+}
+.about:hover{
+    transform:scale(1.02);
+}
+.container{
+    border: 2px solid rgb(89, 86, 86);
+    border-radius: 2mm;
+    height: 233px;
+    width: 433px;
+    align-content: center;
+    background-color: rgb(211, 78, 235);
+    box-shadow: 2px 8px 9px rgb(64, 62, 62);
+    font-family: cursive;
+    transition: transform 0.3s ease-in-out;
+}
+.container:hover{
+    transform:scale(1.02);
+}
+.container p{
+    text-align: center;
+    font-size: 23px;
+}
+.grid{
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr 1fr 1fr;
+    justify-items: center;
+    margin-top:33px ;
+    
+}
+.grid2{
+    display: grid;
+    gap: 2rem;
+    grid-template-rows: 1fr 1fr 1fr;
+    justify-items: center;
+    margin-top:33px ;
+    /* border: 2px solid; */
+    
+}
+.projects{
+    height: 20vh;
+    width: 80vw;
+    border: 2px solid rgb(149, 39, 204);
+    border-radius: 10mm;
+    padding: 23px;
+    font-size: 34px;
+    /* font-family: Verdana, Geneva, Tahoma, sans-serif; */
+    font-family: cursive;
+    background-color: rgb(180, 60, 176);
+    text-align: center;
+    transition: transform 0.3s ease-in-out;
+}
+
+.projects:hover{
+    transform: scale(1.02);
+}
+#grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 23px;
+    border: 1px solid grey;
+    border-radius: 2rem;
+    margin: 20px;
+    background-image: linear-gradient(to right, purple, rgb(97, 97, 212));
+}
+.contact{
+    background-color: rgb(223, 134, 217);
+    border: 2px solid black;
+    border-radius: 3mm;
+    height: 30vh;
+    margin:23px;
+    text-align: center;
+    font-size: 23px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    align-content: center;
+}
+a{
+    text-decoration: none;
+}
+a:hover{
+    color: white;
+}
+.line{
+    border: 1px solid black;
+    margin: 50px;
+}
+footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+
+/* header{
+    position: sticky;
+    top: 0px;
+} */
